@@ -4,7 +4,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * Reactive Transaction Movement Ledger Microservice entry point for the BCP Financial Core.
+ * Reactive Transaction Movement Ledger Microservice entry point for the Financial Core.
  * <p>
  * Records and queries monetary movements for bank products (accounts and credits).
  * </p>
